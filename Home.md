@@ -1,0 +1,3 @@
+# English to Russian Transliterinator
+
+This program is designed to be run at the command line to change English and other Latin-based alphabetical text into Russian Cyrillic according to the understanding of a foreigner who does not speak Russian at all. At least I speak English though. This does not translate any meaning, and you should not use it as a translator. Support for other languages is coming soon.
